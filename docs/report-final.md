@@ -1,5 +1,5 @@
 # DA219B Fullstack Lab Report
-**Student:** MHD Amin Munla  
+**Student:** Mhd Amin Munla  
 **Project:** Senior Companion Check-In Planner  
 **Course:** DA219B
 

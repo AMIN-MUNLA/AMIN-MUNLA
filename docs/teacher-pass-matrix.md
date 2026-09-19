@@ -25,7 +25,7 @@ Evidence:
 - [x] Core demo flow is documented.
 
 Evidence:
-- Run guide in `README.md`.
+- Run guide in the [project README](SENIOR-COMPANION-README.md).
 - Final seminar checklist in `docs/day6-final-pass-checklist.md`.
 
 ## Pass Requirement: Report length/content (1-2 pages)

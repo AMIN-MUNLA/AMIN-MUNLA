@@ -59,12 +59,12 @@ Say this:
 ## 7) Submission Package
 Before submission, verify:
 - GitHub repo is public or teacher has access.
-- README is clear and runnable.
+- [Project README](SENIOR-COMPANION-README.md) is clear and runnable.
 - Report is 1-2 pages.
 - Seminar drill notes are ready.
 
 Files to include in discussion:
-- `README.md`
+- [Project README](SENIOR-COMPANION-README.md)
 - `docs/erd.md`
 - `docs/report-template.md`
 - `docs/seminar-drill.md`

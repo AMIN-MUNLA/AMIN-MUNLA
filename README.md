@@ -1,81 +1,76 @@
-# Senior Companion Check-In Planner (DA219B)
+# Mhd Amin Munla
 
-## Problem Statement
-Older adults often receive check-ins from family members, volunteers, and caregivers, but follow-up information is usually scattered between phone calls and personal notes.  
-This project provides one simple system to log each check-in, track mood after each visit, and see whether medication was taken.
+**Software Engineering student in Sweden · Backend & Full-Stack Development**  
+APIs · Databases · Application Security
 
-## Stack (Required by DA219B)
-- Frontend: React + Vite
-- Backend: Node.js + Express
-- Database: MongoDB Atlas + Mongoose
+## About Me
 
-## Scope Delivered
-- 3 related collections: `Senior`, `Companion`, `CheckInVisit`
-- Full CRUD for main entity `CheckInVisit`
-- 2 relational endpoints:
-  - `GET /api/seniors/:id/check-ins`
-  - `GET /api/companions/:id/check-ins`
-- 1 custom endpoint:
-  - `GET /api/stats/mood-summary`
-- Consistent API error contract:
-  - `{ "error": string, "message": string, "details": any }`
-- React UI requirements covered:
-  - 3 components (`VisitsDashboard`, `VisitForm`, `VisitList`)
-  - loading + error states
-  - controlled form
-  - edit/delete with confirmation
-  - search by senior name + filter by visit type
-  - auto-refresh with `setInterval` and cleanup in `useEffect`
+I enjoy working on the backend side of applications, especially API design, database modelling and the logic connecting services and data. My projects include a team-built local jobs platform, a full-stack check-in planner and a Python command-line film register.
 
-## Project Structure
-- `frontend/`: React app
-- `backend/`: Express API
-- `docs/`: ERD, report, seminar notes
+## Technical Focus
 
-## Quick Setup (Under 5 Minutes)
-1. Open terminal in project root:
-   - `cd "C:\Users\aminm\Documents\New project\da219b-senior-checkin-planner"`
-2. Create env files:
-   - copy `backend/.env.example` to `backend/.env`
-   - copy `frontend/.env.example` to `frontend/.env`
-3. Set real Atlas URI in `backend/.env`:
-   - `MONGODB_URI=your_real_atlas_connection_string`
-4. Install dependencies:
-   - `npm install`
-   - `npm install --prefix backend`
-   - `npm install --prefix frontend`
-5. Seed realistic data:
-   - `npm run seed --prefix backend`
-6. Run app:
-   - `npm run dev`
-7. Verify:
-   - Health: `http://localhost:5000/api/health` (should show `"database":"connected"`)
-   - Frontend: `http://localhost:5173` (or next port if 5173 is busy)
+- REST API design, validation and error handling
+- Relational and document databases, schema design and migrations
+- Connecting React interfaces to backend services
 
-## API Endpoints
+## Featured Projects
 
-### CheckInVisit CRUD
-- `GET /api/check-in-visits`
-- `GET /api/check-in-visits/:id`
-- `POST /api/check-in-visits`
-- `PUT /api/check-in-visits/:id`
-- `DELETE /api/check-in-visits/:id`
+### HobbyJobb
 
-### Relational
-- `GET /api/seniors`
-- `GET /api/companions`
-- `GET /api/seniors/:id/check-ins`
-- `GET /api/companions/:id/check-ins`
+A team project connecting people who need help with local tasks to people offering their services.
 
-### Custom Statistics
-- `GET /api/stats/mood-summary`
-- Optional query params:
-  - `seniorId=<objectId>`
-  - `visitType=call|home_visit|video_call`
+**My role: Backend API & Database.** I focused primarily on the backend API and database layer.
 
-## Seminar Notes
-- If `MONGODB_URI` is missing/placeholder, data endpoints return `503` with clear message.
-- Health route always responds and shows DB state in `database`.
-- ERD: `docs/erd.md`
-- Final report: `docs/report-final.md`
-- Drill script: `docs/seminar-drill.md`
+**My contributions**
+
+- REST APIs for jobs, categories, applications and user profiles, including job CRUD and application flows
+- PostgreSQL schema work, Sequelize models, relationships and migrations
+- Job filtering by category, price and distance, with sorting and pagination
+- Hobby-income calculation logic and demo seed data
+
+**Stack:** React · Node.js · Express · PostgreSQL · Sequelize
+
+[Repository](https://github.com/omar1u7777/hobbyjobb) · [Live app](https://hobbyjobb.vercel.app) · [Team responsibilities](https://github.com/omar1u7777/hobbyjobb/blob/main/readme.md)  
+Examples of my work: [models and migrations](https://github.com/omar1u7777/hobbyjobb/pull/13) · [APIs and backend logic](https://github.com/omar1u7777/hobbyjobb/pull/15)
+
+### Senior Companion Check-In Planner
+
+A full-stack course project for recording check-ins with older adults, including visit notes, mood and medication follow-up.
+
+- REST API with full CRUD for check-in visits and relationships between `Senior`, `Companion` and `CheckInVisit`
+- Search by senior name, filtering by visit type and a mood-summary statistics endpoint
+- React forms connected to the API, with input validation, loading states and consistent error responses
+
+**Stack:** React · Vite · Node.js · Express · MongoDB · Mongoose
+
+The application lives in this repository. [Full project documentation and setup](https://github.com/AMIN-MUNLA/AMIN-MUNLA/blob/main/docs/SENIOR-COMPANION-README.md) · [Database diagram](https://github.com/AMIN-MUNLA/AMIN-MUNLA/blob/main/docs/erd.md)
+
+### Film Register
+
+A Python command-line film catalogue using a `Movie` class and a list of movie objects. A looping menu lets users add films, display the collection and search by full or partial title. Includes validation for required fields, years and menu choices; data is kept in memory during the session.
+
+**Stack:** Python · Object-oriented programming
+
+[Repository](https://github.com/AMIN-MUNLA/film-register)
+
+## Technologies & Tools
+
+| Area | Technologies used in my projects |
+| --- | --- |
+| Languages | JavaScript, Python, SQL, HTML, CSS |
+| Backend | Node.js, Express, REST APIs |
+| Databases | PostgreSQL, MongoDB, Sequelize, Mongoose |
+| Frontend | React, Vite |
+| Tools | Git, GitHub, VS Code |
+
+## Currently Learning
+
+Machine learning, computer security and software architecture, while developing my backend engineering skills.
+
+## Engineering Interests
+
+I am interested in how API contracts, data models and security decisions fit together, and how to keep an application understandable as it grows.
+
+## Contact
+
+Find my projects and contributions on [GitHub @AMIN-MUNLA](https://github.com/AMIN-MUNLA).
