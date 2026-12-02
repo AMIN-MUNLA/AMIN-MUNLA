@@ -1,7 +1,7 @@
 # Mhd Amin Munla
 
-**Software Engineering student in Sweden · Backend & Full-Stack Development**  
-APIs · Databases · Application Security
+**Software Development student | Kristianstad University, Sweden**  
+Backend Engineering · REST APIs · Databases · Application Security
 
 ## About Me
 
@@ -65,7 +65,10 @@ A Python command-line film catalogue using a `Movie` class and a list of movie o
 
 ## Currently Learning
 
-Machine learning, computer security and software architecture, while developing my backend engineering skills.
+- Computer security and software architecture
+- Machine learning fundamentals
+- IoT and embedded systems
+- Automated software testing and regression testing
 
 ## Engineering Interests
 
@@ -73,4 +76,4 @@ I am interested in how API contracts, data models and security decisions fit tog
 
 ## Contact
 
-Find my projects and contributions on [GitHub @AMIN-MUNLA](https://github.com/AMIN-MUNLA).
+[LinkedIn](https://www.linkedin.com/in/mhd-amin-munla-47a18115b) · [GitHub](https://github.com/AMIN-MUNLA)
