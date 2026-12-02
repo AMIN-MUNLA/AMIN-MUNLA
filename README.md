@@ -4,7 +4,7 @@
 
 **Software Development Student · Kristianstad University · Sweden**
 
-Backend Engineering &nbsp; / &nbsp; Application Security &nbsp; / &nbsp; IoT
+Backend Engineering &nbsp; / &nbsp; Full-Stack Development &nbsp; / &nbsp; IoT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhd-amin-munla-47a18115b)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AMIN-MUNLA)
@@ -17,7 +17,7 @@ Backend Engineering &nbsp; / &nbsp; Application Security &nbsp; / &nbsp; IoT
 
 I am a software development student based in Sweden, interested in building reliable backend services and understanding how software behaves from the API to the database.
 
-My practical experience includes REST API development, database modelling, validation, and full-stack applications. I am currently expanding my knowledge of software testing, security and embedded systems.
+My practical experience includes REST API development, database modelling, validation, and full-stack applications. I am currently expanding my knowledge of software testing and embedded systems.
 
 ## Selected projects
 
@@ -94,13 +94,12 @@ A command-line movie catalogue demonstrating object-oriented programming, case-i
 | Area | Focus |
 | :--- | :--- |
 | Software quality | Automated testing and regression testing |
-| Security | Computer security and secure application design |
 | Embedded systems | IoT fundamentals |
 | Computer science | Software architecture |
 
 ## Engineering interests
 
-Reliable APIs, maintainable software, database design and secure systems. Interested in student engineering opportunities in Sweden.
+Reliable APIs, maintainable software and database design. Interested in student engineering opportunities in Sweden.
 
 ---
 
