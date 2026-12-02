@@ -96,7 +96,7 @@ A command-line movie catalogue demonstrating object-oriented programming, case-i
 | Software quality | Automated testing and regression testing |
 | Security | Computer security and secure application design |
 | Embedded systems | IoT fundamentals |
-| Computer science | Machine learning and software architecture |
+| Computer science | Software architecture |
 
 ## Engineering interests
 
